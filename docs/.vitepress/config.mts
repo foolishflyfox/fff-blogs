@@ -85,6 +85,10 @@ export default defineConfig({
                   text: "软件设计: 从专业到卓越",
                   link: "software-design",
                 },
+                {
+                  text: "构建之法: 现代软件工程第四版",
+                  link: "construction-method",
+                },
               ],
             },
             {
