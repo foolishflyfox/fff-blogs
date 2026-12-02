@@ -183,6 +183,18 @@ export default defineConfig({
                       text: "2.24 电感器",
                       link: "chapter_2/2_24/",
                     },
+                    {
+                      text: "2.25 复杂电路建模",
+                      link: "chapter_2/2_25/",
+                    },
+                    {
+                      text: "2.26 复数",
+                      link: "chapter_2/2_26/",
+                    },
+                    {
+                      text: "2.27 正弦电源电路",
+                      link: "chapter_2/2_27/",
+                    },
                   ],
                 },
               ],

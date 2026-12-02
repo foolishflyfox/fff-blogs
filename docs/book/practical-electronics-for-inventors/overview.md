@@ -2,7 +2,7 @@
 
 *Practical Electronics for Inventors, 4th Edition*
 
-本书内容目前包括第 1 章「电子学导论」和第 2 章「理论」的 2.1–2.24 节。
+本书内容目前包括第 1 章「电子学导论」和第 2 章「理论」的 2.1–2.27 节。
 
 ## 第 1 章 电子学导论
 
@@ -34,3 +34,6 @@
 - [2.22 市电供电](./chapter_2/2_22/index.md)
 - [2.23 电容器](./chapter_2/2_23/index.md)
 - [2.24 电感器](./chapter_2/2_24/index.md)
+- [2.25 复杂电路建模](./chapter_2/2_25/index.md)
+- [2.26 复数](./chapter_2/2_26/index.md)
+- [2.27 正弦电源电路](./chapter_2/2_27/index.md)
