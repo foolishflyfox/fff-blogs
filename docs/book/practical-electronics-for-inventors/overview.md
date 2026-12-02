@@ -1,0 +1,36 @@
+# 发明家实用电子学（第 4 版）
+
+*Practical Electronics for Inventors, 4th Edition*
+
+本书内容目前包括第 1 章「电子学导论」和第 2 章「理论」的 2.1–2.24 节。
+
+## 第 1 章 电子学导论
+
+- [第 1 章 电子学导论](./chapter_1/index.md)
+
+## 第 2 章 理论
+
+- [2.1 电子学理论](./chapter_2/2_1/index.md)
+- [2.2 电流](./chapter_2/2_2/index.md)
+- [2.3 电压](./chapter_2/2_3/index.md)
+- [2.4 导电的微观图景（供感兴趣的读者阅读）](./chapter_2/2_4/index.md)
+- [2.5 电阻、电阻率与电导率](./chapter_2/2_5/index.md)
+- [2.6 绝缘体、导体与半导体](./chapter_2/2_6/index.md)
+- [2.7 热与功率](./chapter_2/2_7/index.md)
+- [2.8 热传导与热阻](./chapter_2/2_8/index.md)
+- [2.9 线规](./chapter_2/2_9/index.md)
+- [2.10 地与接地](./chapter_2/2_10/index.md)
+- [2.11 电路](./chapter_2/2_11/index.md)
+- [2.12 欧姆定律与电阻器](./chapter_2/2_12/index.md)
+- [2.13 电压源与电流源](./chapter_2/2_13/index.md)
+- [2.14 测量电压、电流与电阻](./chapter_2/2_14/index.md)
+- [2.15 电池的组合连接](./chapter_2/2_15/index.md)
+- [2.16 开路与短路](./chapter_2/2_16/index.md)
+- [2.17 基尔霍夫定律](./chapter_2/2_17/index.md)
+- [2.18 叠加定理](./chapter_2/2_18/index.md)
+- [2.19 戴维南定理与诺顿定理](./chapter_2/2_19/index.md)
+- [2.20 交流电路](./chapter_2/2_20/index.md)
+- [2.21 交流电与电阻：电压、电流的有效值](./chapter_2/2_21/index.md)
+- [2.22 市电供电](./chapter_2/2_22/index.md)
+- [2.23 电容器](./chapter_2/2_23/index.md)
+- [2.24 电感器](./chapter_2/2_24/index.md)

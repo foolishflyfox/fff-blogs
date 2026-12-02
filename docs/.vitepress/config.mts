@@ -73,9 +73,120 @@ export default defineConfig({
     sidebar: {
       "/book/": [
         {
-          text: "书籍",
+          text: "读书",
           items: [
             { text: "总览", link: "overview" },
+            {
+              text: "发明家实用电子学",
+              prefix: "practical-electronics-for-inventors",
+              collapsed: true,
+              items: [
+                { text: "总览", link: "overview" },
+                { text: "第 1 章 电子学导论", link: "chapter_1/" },
+                {
+                  text: "第 2 章 理论",
+                  collapsed: true,
+                  items: [
+                    {
+                      text: "2.1 电子学理论",
+                      link: "chapter_2/2_1/",
+                    },
+                    {
+                      text: "2.2 电流",
+                      link: "chapter_2/2_2/",
+                    },
+                    {
+                      text: "2.3 电压",
+                      link: "chapter_2/2_3/",
+                    },
+                    {
+                      text: "2.4 导电的微观图景（供感兴趣的读者阅读）",
+                      link: "chapter_2/2_4/",
+                    },
+                    {
+                      text: "2.5 电阻、电阻率与电导率",
+                      link: "chapter_2/2_5/",
+                    },
+                    {
+                      text: "2.6 绝缘体、导体与半导体",
+                      link: "chapter_2/2_6/",
+                    },
+                    {
+                      text: "2.7 热与功率",
+                      link: "chapter_2/2_7/",
+                    },
+                    {
+                      text: "2.8 热传导与热阻",
+                      link: "chapter_2/2_8/",
+                    },
+                    {
+                      text: "2.9 线规",
+                      link: "chapter_2/2_9/",
+                    },
+                    {
+                      text: "2.10 地与接地",
+                      link: "chapter_2/2_10/",
+                    },
+                    {
+                      text: "2.11 电路",
+                      link: "chapter_2/2_11/",
+                    },
+                    {
+                      text: "2.12 欧姆定律与电阻器",
+                      link: "chapter_2/2_12/",
+                    },
+                    {
+                      text: "2.13 电压源与电流源",
+                      link: "chapter_2/2_13/",
+                    },
+                    {
+                      text: "2.14 测量电压、电流与电阻",
+                      link: "chapter_2/2_14/",
+                    },
+                    {
+                      text: "2.15 电池的组合连接",
+                      link: "chapter_2/2_15/",
+                    },
+                    {
+                      text: "2.16 开路与短路",
+                      link: "chapter_2/2_16/",
+                    },
+                    {
+                      text: "2.17 基尔霍夫定律",
+                      link: "chapter_2/2_17/",
+                    },
+                    {
+                      text: "2.18 叠加定理",
+                      link: "chapter_2/2_18/",
+                    },
+                    {
+                      text: "2.19 戴维南定理与诺顿定理",
+                      link: "chapter_2/2_19/",
+                    },
+                    {
+                      text: "2.20 交流电路",
+                      link: "chapter_2/2_20/",
+                    },
+                    {
+                      text: "2.21 交流电与电阻：电压、电流的有效值",
+                      link: "chapter_2/2_21/",
+                    },
+                    {
+                      text: "2.22 市电供电",
+                      link: "chapter_2/2_22/",
+                    },
+                    {
+                      text: "2.23 电容器",
+                      link: "chapter_2/2_23/",
+                    },
+                    {
+                      text: "2.24 电感器",
+                      link: "chapter_2/2_24/",
+                    },
+                  ],
+                },
+              ],
+            },
             {
               text: "软件架构",
               prefix: "architecture",
@@ -200,7 +311,7 @@ export default defineConfig({
   vite: {
     server: {
       // 设置服务端口号
-      port: 6011,
+      port: 5088,
       // 允许局域网访问
       host: true,
     },
