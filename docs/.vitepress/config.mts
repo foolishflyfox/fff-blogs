@@ -195,6 +195,10 @@ export default defineConfig({
                       text: "2.27 正弦电源电路",
                       link: "chapter_2/2_27/",
                     },
+                    {
+                      text: "2.28 交流电路中的功率",
+                      link: "chapter_2/2_28/",
+                    },
                   ],
                 },
               ],
