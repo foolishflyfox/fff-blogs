@@ -199,6 +199,42 @@ export default defineConfig({
                       text: "2.28 交流电路中的功率",
                       link: "chapter_2/2_28/",
                     },
+                    {
+                      text: "2.29 戴维南定理的交流形式",
+                      link: "chapter_2/2_29/",
+                    },
+                    {
+                      text: "2.30 谐振电路",
+                      link: "chapter_2/2_30/",
+                    },
+                    {
+                      text: "2.31 分贝讲解",
+                      link: "chapter_2/2_31/",
+                    },
+                    {
+                      text: "2.32 输入阻抗与输出阻抗",
+                      link: "chapter_2/2_32/",
+                    },
+                    {
+                      text: "2.33 双端口网络与滤波器",
+                      link: "chapter_2/2_33/",
+                    },
+                    {
+                      text: "2.34 暂态电路",
+                      link: "chapter_2/2_34/",
+                    },
+                    {
+                      text: "2.35 含周期性非正弦电源的电路",
+                      link: "chapter_2/2_35/",
+                    },
+                    {
+                      text: "2.36 非周期性电源",
+                      link: "chapter_2/2_36/",
+                    },
+                    {
+                      text: "2.37 SPICE",
+                      link: "chapter_2/2_37/",
+                    },
                   ],
                 },
               ],

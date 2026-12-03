@@ -2,7 +2,7 @@
 
 *Practical Electronics for Inventors, 4th Edition*
 
-本书内容目前包括第 1 章「电子学导论」和第 2 章「理论」的 2.1–2.28 节。
+本书内容目前包括第 1 章「电子学导论」和第 2 章「理论」的 2.1–2.37 节。
 
 ## 第 1 章 电子学导论
 
@@ -38,3 +38,12 @@
 - [2.26 复数](./chapter_2/2_26/index.md)
 - [2.27 正弦电源电路](./chapter_2/2_27/index.md)
 - [2.28 交流电路中的功率（视在功率、有功功率、无功功率）](./chapter_2/2_28/index.md)
+- [2.29 戴维南定理的交流形式](./chapter_2/2_29/index.md)
+- [2.30 谐振电路](./chapter_2/2_30/index.md)
+- [2.31 分贝讲解](./chapter_2/2_31/index.md)
+- [2.32 输入阻抗与输出阻抗](./chapter_2/2_32/index.md)
+- [2.33 双端口网络与滤波器](./chapter_2/2_33/index.md)
+- [2.34 暂态电路](./chapter_2/2_34/index.md)
+- [2.35 含周期性非正弦电源的电路](./chapter_2/2_35/index.md)
+- [2.36 非周期性电源](./chapter_2/2_36/index.md)
+- [2.37 SPICE](./chapter_2/2_37/index.md)
