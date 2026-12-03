@@ -28,15 +28,14 @@ function addLinkPrefix(
 ): DefaultTheme.SidebarItem {
   if (item.link !== undefined) {
     item.link = posix.join(prefix, item.link);
-  } else {
-    let newPrefix = prefix;
-    if (item.prefix) {
-      newPrefix = posix.join(newPrefix, item.prefix);
-      delete item.prefix;
-    }
-    if (item.items?.length) {
-      item.items.forEach((e) => addLinkPrefix(e, newPrefix));
-    }
+  }
+  let newPrefix = prefix;
+  if (item.prefix) {
+    newPrefix = posix.join(newPrefix, item.prefix);
+    delete item.prefix;
+  }
+  if (item.items?.length) {
+    item.items.forEach((e) => addLinkPrefix(e, newPrefix));
   }
   return item;
 }
@@ -235,6 +234,21 @@ export default defineConfig({
                       text: "2.37 SPICE",
                       link: "chapter_2/2_37/",
                     },
+                  ],
+                },
+                {
+                  text: "第 3 章 基本电子电路元件",
+                  collapsed: false,
+                  items: [
+                    { text: "3.1 导线、电缆与连接器", link: "chapter_3/3_1/" },
+                    { text: "3.2 电池", link: "chapter_3/3_2/" },
+                    { text: "3.3 开关", link: "chapter_3/3_3/" },
+                    { text: "3.4 继电器", link: "chapter_3/3_4/" },
+                    { text: "3.5 电阻器", link: "chapter_3/3_5/" },
+                    { text: "3.6 电容器", link: "chapter_3/3_6/" },
+                    { text: "3.7 电感器", link: "chapter_3/3_7/" },
+                    { text: "3.8 变压器", link: "chapter_3/3_8/" },
+                    { text: "3.9 熔断器与断路器", link: "chapter_3/3_9/" },
                   ],
                 },
               ],

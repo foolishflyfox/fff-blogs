@@ -2,7 +2,7 @@
 
 *Practical Electronics for Inventors, 4th Edition*
 
-本书内容目前包括第 1 章「电子学导论」和第 2 章「理论」的 2.1–2.37 节。
+本书内容目前包括第 1 章「电子学导论」、第 2 章「理论」的 2.1–2.37 节，以及第 3 章「基本电子电路元件」的 3.1–3.9 节。
 
 ## 第 1 章 电子学导论
 
@@ -47,3 +47,15 @@
 - [2.35 含周期性非正弦电源的电路](./chapter_2/2_35/index.md)
 - [2.36 非周期性电源](./chapter_2/2_36/index.md)
 - [2.37 SPICE](./chapter_2/2_37/index.md)
+
+## 第 3 章 基本电子电路元件
+
+- [3.1 导线、电缆与连接器](./chapter_3/3_1/index.md)
+- [3.2 电池](./chapter_3/3_2/index.md)
+- [3.3 开关](./chapter_3/3_3/index.md)
+- [3.4 继电器](./chapter_3/3_4/index.md)
+- [3.5 电阻器](./chapter_3/3_5/index.md)
+- [3.6 电容器](./chapter_3/3_6/index.md)
+- [3.7 电感器](./chapter_3/3_7/index.md)
+- [3.8 变压器](./chapter_3/3_8/index.md)
+- [3.9 熔断器与断路器](./chapter_3/3_9/index.md)
