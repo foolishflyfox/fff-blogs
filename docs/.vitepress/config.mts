@@ -263,6 +263,22 @@ export default defineConfig({
                     { text: "4.6 集成电路", link: "chapter_4/4_6/" },
                   ],
                 },
+                {
+                  text: "第 5 章 光电子学",
+                  collapsed: false,
+                  items: [
+                    { text: "5.1 光子简述", link: "chapter_5/5_1/" },
+                    { text: "5.2 灯", link: "chapter_5/5_2/" },
+                    { text: "5.3 发光二极管", link: "chapter_5/5_3/" },
+                    { text: "5.4 光敏电阻", link: "chapter_5/5_4/" },
+                    { text: "5.5 光电二极管", link: "chapter_5/5_5/" },
+                    { text: "5.6 太阳能电池", link: "chapter_5/5_6/" },
+                    { text: "5.7 光电晶体管", link: "chapter_5/5_7/" },
+                    { text: "5.8 光控晶闸管", link: "chapter_5/5_8/" },
+                    { text: "5.9 光耦合器", link: "chapter_5/5_9/" },
+                    { text: "5.10 光纤", link: "chapter_5/5_10/" },
+                  ],
+                },
               ],
             },
             {
