@@ -251,6 +251,18 @@ export default defineConfig({
                     { text: "3.9 熔断器与断路器", link: "chapter_3/3_9/" },
                   ],
                 },
+                {
+                  text: "第 4 章 半导体",
+                  collapsed: false,
+                  items: [
+                    { text: "4.1 半导体技术", link: "chapter_4/4_1/" },
+                    { text: "4.2 二极管", link: "chapter_4/4_2/" },
+                    { text: "4.3 晶体管", link: "chapter_4/4_3/" },
+                    { text: "4.4 晶闸管", link: "chapter_4/4_4/" },
+                    { text: "4.5 瞬态电压抑制器", link: "chapter_4/4_5/" },
+                    { text: "4.6 集成电路", link: "chapter_4/4_6/" },
+                  ],
+                },
               ],
             },
             {
