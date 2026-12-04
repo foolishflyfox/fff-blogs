@@ -292,6 +292,17 @@ export default defineConfig({
                     { text: "6.7 全球定位系统（GPS）", link: "chapter_6/6_7/" },
                   ],
                 },
+                {
+                  text: "第 7 章 电子学实践",
+                  collapsed: false,
+                  items: [
+                    { text: "7.1 安全", link: "chapter_7/7_1/" },
+                    { text: "7.2 电路制作", link: "chapter_7/7_2/" },
+                    { text: "7.3 万用表", link: "chapter_7/7_3/" },
+                    { text: "7.4 示波器", link: "chapter_7/7_4/" },
+                    { text: "7.5 电子实验室", link: "chapter_7/7_5/" },
+                  ],
+                },
               ],
             },
             {
