@@ -328,6 +328,22 @@ export default defineConfig({
                     { text: "8.18 应用", link: "chapter_8/8_18/" },
                   ],
                 },
+                {
+                  text: "第 9 章 滤波器",
+                  collapsed: false,
+                  items: [
+                    { text: "第 9 章导言", link: "chapter_9/" },
+                    { text: "9.1 开始设计滤波器前需要了解的事项", link: "chapter_9/9_1/" },
+                    { text: "9.2 基本滤波器", link: "chapter_9/9_2/" },
+                    { text: "9.3 无源低通滤波器设计", link: "chapter_9/9_3/" },
+                    { text: "9.4 关于滤波器类型的说明", link: "chapter_9/9_4/" },
+                    { text: "9.5 无源高通滤波器设计", link: "chapter_9/9_5/" },
+                    { text: "9.6 无源带通滤波器设计", link: "chapter_9/9_6/" },
+                    { text: "9.7 无源陷波滤波器设计", link: "chapter_9/9_7/" },
+                    { text: "9.8 有源滤波器设计", link: "chapter_9/9_8/" },
+                    { text: "9.9 集成滤波电路", link: "chapter_9/9_9/" },
+                  ],
+                },
               ],
             },
             {
