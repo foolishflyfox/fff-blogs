@@ -344,6 +344,20 @@ export default defineConfig({
                     { text: "9.9 集成滤波电路", link: "chapter_9/9_9/" },
                   ],
                 },
+                {
+                  text: "第 10 章 振荡器与定时器",
+                  collapsed: false,
+                  items: [
+                    { text: "第 10 章导言", link: "chapter_10/" },
+                    { text: "10.1 RC 张弛振荡器", link: "chapter_10/10_1/" },
+                    { text: "10.2 555 定时器集成电路", link: "chapter_10/10_2/" },
+                    { text: "10.3 压控振荡器", link: "chapter_10/10_3/" },
+                    { text: "10.4 文氏桥与双 T 振荡器", link: "chapter_10/10_4/" },
+                    { text: "10.5 LC 振荡器（正弦振荡器）", link: "chapter_10/10_5/" },
+                    { text: "10.6 晶体振荡器", link: "chapter_10/10_6/" },
+                    { text: "10.7 微控制器振荡器", link: "chapter_10/10_7/" },
+                  ],
+                },
               ],
             },
             {
