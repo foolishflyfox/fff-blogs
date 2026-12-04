@@ -394,6 +394,18 @@ export default defineConfig({
                     { text: "12.11 存储器件", link: "chapter_12/12_11/" },
                   ],
                 },
+                {
+                  text: "第 13 章 微控制器",
+                  collapsed: false,
+                  items: [
+                    { text: "第 13 章导言", link: "chapter_13/" },
+                    { text: "13.1 微控制器的基本结构", link: "chapter_13/13_1/" },
+                    { text: "13.2 微控制器示例", link: "chapter_13/13_2/" },
+                    { text: "13.3 评估板与开发板", link: "chapter_13/13_3/" },
+                    { text: "13.4 Arduino", link: "chapter_13/13_4/" },
+                    { text: "13.5 与微控制器连接的接口", link: "chapter_13/13_5/" },
+                  ],
+                },
               ],
             },
             {
