@@ -279,6 +279,19 @@ export default defineConfig({
                     { text: "5.10 光纤", link: "chapter_5/5_10/" },
                   ],
                 },
+                {
+                  text: "第 6 章 传感器",
+                  collapsed: false,
+                  items: [
+                    { text: "6.1 基本原理", link: "chapter_6/6_1/" },
+                    { text: "6.2 温度", link: "chapter_6/6_2/" },
+                    { text: "6.3 接近与触摸", link: "chapter_6/6_3/" },
+                    { text: "6.4 运动、力与压力", link: "chapter_6/6_4/" },
+                    { text: "6.5 化学量", link: "chapter_6/6_5/" },
+                    { text: "6.6 光、辐射、磁与声", link: "chapter_6/6_6/" },
+                    { text: "6.7 全球定位系统（GPS）", link: "chapter_6/6_7/" },
+                  ],
+                },
               ],
             },
             {
